@@ -31,7 +31,8 @@ CORS(app,
                  "http://localhost:5000",
                  "https://excel-to-db-iare.onrender.com",
                  "https://ai-to-db-iare.onrender.com",
-                 "https://authentication-for-iare.onrender.com",  # Update with your Vercel URL
+                 "https://authentication-for-iare.onrender.com", 
+                 "https://frontend-iare-pat.vercel.app"# Update with your Vercel URL
              ],
              "allow_headers": ["Content-Type", "Authorization"],
              "supports_credentials": True
@@ -194,3 +195,4 @@ if __name__ == '__main__':
         port=FLASK_PORT,
         debug=FLASK_DEBUG
     )
+
